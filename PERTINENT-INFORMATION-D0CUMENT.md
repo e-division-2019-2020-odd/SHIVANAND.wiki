@@ -14,3 +14,5 @@
 * the term "Loading-Unloading machine" is also used in broader sense to apply to all machines that can be used in loading-unloading work,such as cranes,portable and mobile conveyors,power shovels and scrapers.
 
 * They may be stationary, self proplled,or movable,depending on thier application.The principle parts of the machine are the frame, the lifting mechanism, and the carrying system. Self-proplled machines are eqipped with amechanism for movement;rotating types are equipped with rotation mechanism.
+
+## THE EXISTING SOLUTIONS FOR LOADING AND UNLOADING MACHINES
